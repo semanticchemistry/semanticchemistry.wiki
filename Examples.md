@@ -4,20 +4,22 @@ This page lists examples of CHEMINF use. To resolve what one of those cryptic CH
 
 Here are some labels:
 
-|| *Resource*     || *Label*               || *Resource*     || *Label* ||
-|| CHEMINF_000000 || chemical entity       || CHEMINF_000087 || chemical quality ||
-|| CHEMINF_000031 || molecular entity      || CHEMINF_000087 || molecular entity quality ||
-|| CHEMINF_000200 || has attribute ||
-|| IAO_0000136    || is about ||
-|| SIO_000300     || has value ||
-|| CHEMINF_000012 || has value ||
-|| CHEMINF_000113 || InChI descriptor ||
-|| CHEMINF_000018 || SMILES descriptor ||
-|| CHEMINF_000143 || is descriptor of ||
-|| CHEMINF_000230 || composition ||
-|| SIO_000008     || has attribute ||
-|| CHEMINF_000087 || electronic descriptor ||
-|| CHEMINF_000136 || constitutional descriptor ||
+<table>
+<tr><td><b>Resource</b></td><td><b>Label</b></td><td><b>Resource</b></td><td><b>Label</b></td></tr>
+<tr><td>CHEMINF_000000</td><td>chemical entity</td><td>CHEMINF_000087</td><td>chemical quality</tr></td>
+<tr><td>CHEMINF_000031</td><td>molecular entity</td><td>CHEMINF_000087</td><td>molecular entity quality</tr></td>
+<tr><td>CHEMINF_000200</td><td>has attribute</tr></td>
+<tr><td>IAO_0000136</td><td>is about</tr></td>
+<tr><td>SIO_000300</td><td>has value</tr></td>
+<tr><td>CHEMINF_000012</td><td>has value</tr></td>
+<tr><td>CHEMINF_000113</td><td>InChI descriptor</tr></td>
+<tr><td>CHEMINF_000018</td><td>SMILES descriptor</tr></td>
+<tr><td>CHEMINF_000143</td><td>is descriptor of</tr></td>
+<tr><td>CHEMINF_000230</td><td>composition</tr></td>
+<tr><td>SIO_000008</td><td>has attribute</tr></td>
+<tr><td>CHEMINF_000087</td><td>electronic descriptor</tr></td>
+<tr><td>CHEMINF_000136</td><td>constitutional descriptor</tr></td>
+</table>
 
 ## Define a file format (RDF/XML)
 
