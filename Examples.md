@@ -70,19 +70,21 @@ Used [here](http://rdf.openmolecules.net/) in RDF/XML format.
 
 ## Database Identifiers
 
-|| *Resource*     || *Label*                ||
-|| CHEMINF_000200 || has attribute          ||
-|| SIO_000300     || has value              ||
-|| CHEMINF_000405 || ChemSpider identifier  ||
-|| CHEMINF_000406 || DrugBank identifier  ||
-|| CHEMINF_000407 || ChEBI identifier  ||
-|| CHEMINF_000408 || HMDB identifier  ||
-|| CHEMINF_000409 || KEGG identifier  ||
-|| CHEMINF_000410 || Wikipedia identifier  ||
-|| CHEMINF_000411 || Reactome identifier  ||
-|| CHEMINF_000412 || PubChem identifier  ||
-|| CHEMINF_000446 || CAS number  ||
-|| CHEMINF_000447 || EINECS No  ||
+<table>
+<tr><td><b>Resource</b></td><td><b>Label</b></td></tr>
+<tr><td>CHEMINF_000200</td><td>has attribute</td></tr>  
+<tr><td>SIO_000300</td><td>has value</td></tr>
+<tr><td>CHEMINF_000405</td><td>ChemSpider identifier</td></tr>
+<tr><td>CHEMINF_000406</td><td>DrugBank identifier</td></tr>
+<tr><td>CHEMINF_000407</td><td>ChEBI identifier</td></tr>
+<tr><td>CHEMINF_000408</td><td>HMDB identifier</td></tr>
+<tr><td>CHEMINF_000409</td><td>KEGG identifier</td></tr>
+<tr><td>CHEMINF_000410</td><td>Wikipedia identifier</td></tr>
+<tr><td>CHEMINF_000411</td><td>Reactome identifier</td></tr>
+<tr><td>CHEMINF_000412</td><td>PubChem identifier</td></tr>
+<tr><td>CHEMINF_000446</td><td>CAS number</td></tr>
+<tr><td>CHEMINF_000447</td><td>EINECS No</td></tr>
+</table>
 
 To add a ChemSpider identifier:
 
